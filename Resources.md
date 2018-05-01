@@ -6,14 +6,14 @@ http://www.need.org/files/curriculum/guides/energyfromthesunstudentguide.pdf pg.
 air pressure as a function of position - 
 
 
-the humidity of clouds - 
+the humidity of clouds - 100%
+https://www.atmos-chem-phys.net/4/639/2004/acp-4-639-2004.pdf
 
+the humidity of the air around clouds - 95%
+https://www.atmos-chem-phys.net/4/639/2004/acp-4-639-2004.pdf
 
-the humidity of the air around clouds - 
-
-
-the humidity of air - 
-
+the humidity of air - 69%
+https://www.currentresults.com/Weather/Illinois/humidity-july.php
 
 the air pressure of tornados - 
 
