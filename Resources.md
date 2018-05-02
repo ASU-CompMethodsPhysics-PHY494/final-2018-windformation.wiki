@@ -31,10 +31,10 @@ the temperature as a function of position -
 
 
 the temperature of clouds - 329 K
-https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm (for nimbrostratus at 2000 m
+https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm (for nimbostratus at 2000 m)
 
 the temperature of the air around clouds - 329 K
-https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm
+https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm (for nimbostratus at 2000 m)
 
 the temperature of the air - 329 K
-https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm
+https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm (for nimbostratus at 2000 m)
