@@ -38,3 +38,5 @@ https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm (for nimbostratus at
 
 the temperature of the air - 329 K
 https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm (for nimbostratus at 2000 m)
+
+diffusion coefficient of water in air - 0.282 cm2/s
