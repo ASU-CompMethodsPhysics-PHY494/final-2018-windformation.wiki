@@ -3,8 +3,8 @@ The values for this simulation will be based on the parameters in Chicago.
 energy from the sun - 3 kWh/m^2/day
 http://www.need.org/files/curriculum/guides/energyfromthesunstudentguide.pdf pg.8 
 
-air pressure as a function of position - 
-
+air pressure as a function of position - P = 101325*e^(-0.000119806)
+https://en.wikipedia.org/wiki/Barometric_formula
 
 the humidity of clouds - 100%
 https://www.atmos-chem-phys.net/4/639/2004/acp-4-639-2004.pdf
