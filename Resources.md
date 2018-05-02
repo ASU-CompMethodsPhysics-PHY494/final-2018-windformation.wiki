@@ -3,7 +3,7 @@ The values for this simulation will be based on the parameters in Chicago.
 energy from the sun - 3 kWh/m^2/day
 http://www.need.org/files/curriculum/guides/energyfromthesunstudentguide.pdf (pg.8)
 
-air pressure as a function of position - P = 101325*e^(-0.000119806)
+air pressure as a function of position - P = 101325*e^(-0.000119806*h)
 https://en.wikipedia.org/wiki/Barometric_formula
 
 the humidity of clouds - 100%
@@ -31,7 +31,7 @@ the temperature as a function of position -
 
 
 the temperature of clouds - 329 K
-https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm
+https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm (for nimbrostratus at 2000 m
 
 the temperature of the air around clouds - 329 K
 https://www.cwb.gov.tw/V7e/knowledge/encyclopedia/me006.htm
